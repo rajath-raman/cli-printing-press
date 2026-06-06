@@ -1,5 +1,18 @@
 # Changelog
 
+## [4.23.0](https://github.com/mvanhorn/cli-printing-press/compare/v4.22.1...v4.23.0) (2026-06-06)
+
+
+### Features
+
+* **cli:** port self-teaching loop into generator templates ([#2440](https://github.com/mvanhorn/cli-printing-press/issues/2440)) ([eb7ef10](https://github.com/mvanhorn/cli-printing-press/commit/eb7ef10deee696b7a962873b7d2c93a5b8d6b67e))
+
+
+### Bug Fixes
+
+* **cli:** keep defaulted high-frequency query params in global filter ([#2678](https://github.com/mvanhorn/cli-printing-press/issues/2678)) ([a12e75c](https://github.com/mvanhorn/cli-printing-press/commit/a12e75ca8f734ce2d81079e79ec7218633f32e0e))
+* **cli:** prefer Chrome profiles with auth cookies ([#2681](https://github.com/mvanhorn/cli-printing-press/issues/2681)) ([067e947](https://github.com/mvanhorn/cli-printing-press/commit/067e9476b165083f681bc7f51bd3aa2dcb826ed1))
+
 ## [4.22.1](https://github.com/mvanhorn/cli-printing-press/compare/v4.22.0...v4.22.1) (2026-06-05)
 
 
